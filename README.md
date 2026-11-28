@@ -263,11 +263,13 @@ The baseline implementation was compared against two experimental configurations
 | KSA (TAG + ALU) | 134,935.66 µm² | 49.02 MHz | 5.99 mW | 0.12220 nJ | 1.49× |
 | CLA (TAG + ALU) | 143,044.69 µm² | 51.31 MHz | 6.30 mW | 0.12278 nJ | 1.56× |
 
-> Power estimates were obtained at the maximum achievable operating frequency of each configuration rather than at a common clock frequency. This evaluation therefore compares the power characteristics at each architecture's maximum-performance operating point. The synthesis and implementation tools account for the mapped design and switching activity in their power estimates.
+> Power estimates were obtained at the maximum achievable operating frequency of each configuration rather than at a common clock frequency. This evaluation therefore compares the power characteristics at each architecture's maximum-performance operating point. The synthesis and implementation tools account for the mapped design and switching activity in their power estimates. Energy per cycle (EPC) is calculated as estimated power divided by estimated maximum frequency.
 
 Compared with the baseline, the KSA configuration achieved approximately 48.8% higher estimated maximum frequency, with a 2.43% increase in mapped core area and a 48.3% increase in estimated power consumption.
 
 The hierarchical CLA (2 × 32-bit blocks) configuration achieved approximately 55.7% higher estimated maximum frequency, with an 8.59% increase in mapped core area and a 55.9% increase in estimated power consumption.
+
+Despite operating at considerably higher frequencies, both experimental configurations exhibit nearly identical estimated energy per cycle to the baseline. Among the evaluated configurations, KSA achieved the lowest estimated EPC (0.12220 nJ/cycle).
 
 > Adder architectures reuses the IP from [High-Performance Adder Architectures](https://github.com/KARAN-D05/High-Performance-Adder-Architectures).
 
