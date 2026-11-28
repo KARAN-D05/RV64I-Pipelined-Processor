@@ -257,11 +257,13 @@ The primary focus of this project is processor architecture and microarchitectur
 
 The baseline implementation was compared against two experimental configurations: a 64-bit Kogge–Stone Adder (KSA) and a Carry Lookahead Adder (CLA), each integrated into the TAG and ALU datapaths.
 
-| **Configuration** | **Area** | **Estimated Fmax** | **Relative Speedup** | **Clock** | **Estimated Power** |
+| Configuration | Area (µm²) | Estimated Fmax (MHz) | Relative Speedup | Estimated Power (mW) | Energy(nJ)/Cycle |
 |---|---|---|---|---|---|
-| RCA (TAG + ALU) | 131,735.09 µm² | 32.95 MHz | 1.00× | 30.35 ns | 4.04 mW |
-| KSA (TAG + ALU) | 134,935.66 µm² | 49.02 MHz | 1.49× | 20.40 ns | 5.99 mW |
-| CLA (TAG + ALU) | 143,044.69 µm² | 51.31 MHz | 1.56× | 19.49 ns | 6.30 mW |
+| RCA (TAG + ALU) | 131,735.09 | 32.95 | 1.00× | 4.04 | 0.12261 |
+| KSA (TAG + ALU) | 134,935.66 | 49.02 | 1.49× | 5.99 | 0.12220 |
+| CLA (TAG + ALU) | 143,044.69 | 51.31 | 1.56× | 6.30 | 0.12278 |
+
+> Power estimates were obtained at the maximum achievable operating frequency of each configuration rather than at a common clock frequency. This evaluation therefore compares the power characteristics at each architecture's maximum-performance operating point. The synthesis and implementation tools account for the mapped design and switching activity in their power estimates.
 
 > Adder architectures reuses the IP from [High-Performance Adder Architectures](https://github.com/KARAN-D05/High-Performance-Adder-Architectures).
 
