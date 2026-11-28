@@ -257,19 +257,19 @@ The primary focus of this project is processor architecture and microarchitectur
 
 The baseline implementation was compared against two experimental configurations: a 64-bit Kogge–Stone Adder (KSA) and a Carry Lookahead Adder (CLA), each integrated into the TAG and ALU datapaths.
 
-| Configuration | Area (µm²) | Estimated Fmax (MHz) | Relative Speedup | Estimated Power (mW) | Energy(nJ)/Cycle |
+| Configuration | Area | Estimated Fmax | Relative Speedup | Estimated Power | Energy/Cycle |
 |---|---|---|---|---|---|
-| RCA (TAG + ALU) | 131,735.09 | 32.95 | 1.00× | 4.04 | 0.12261 |
-| KSA (TAG + ALU) | 134,935.66 | 49.02 | 1.49× | 5.99 | 0.12220 |
-| CLA (TAG + ALU) | 143,044.69 | 51.31 | 1.56× | 6.30 | 0.12278 |
+| RCA (TAG + ALU) | 131,735.09 µm² | 32.95 MHz | 1.00× | 4.04 mW | 0.12261 nJ |
+| KSA (TAG + ALU) | 134,935.66 µm² | 49.02 MHz | 1.49× | 5.99 mW | 0.12220 nJ |
+| CLA (TAG + ALU) | 143,044.69 µm² | 51.31 MHz | 1.56× | 6.30 mW | 0.12278 nJ |
 
 > Power estimates were obtained at the maximum achievable operating frequency of each configuration rather than at a common clock frequency. This evaluation therefore compares the power characteristics at each architecture's maximum-performance operating point. The synthesis and implementation tools account for the mapped design and switching activity in their power estimates.
-
-> Adder architectures reuses the IP from [High-Performance Adder Architectures](https://github.com/KARAN-D05/High-Performance-Adder-Architectures).
 
 Compared with the baseline, the KSA configuration achieved approximately 48.8% higher estimated maximum frequency, with a 2.43% increase in mapped core area and a 48.3% increase in estimated power consumption.
 
 The hierarchical CLA (2 × 32-bit blocks) configuration achieved approximately 55.7% higher estimated maximum frequency, with an 8.59% increase in mapped core area and a 55.9% increase in estimated power consumption.
+
+> Adder architectures reuses the IP from [High-Performance Adder Architectures](https://github.com/KARAN-D05/High-Performance-Adder-Architectures).
 
 ## ⚙️ Supported Instructions
 
