@@ -258,7 +258,7 @@ The primary focus of this project is processor architecture and microarchitectur
 The baseline implementation was compared against two experimental configurations: a 64-bit Kogge–Stone Adder (KSA) and a Carry Lookahead Adder (CLA), each integrated into the TAG and ALU datapaths.
 
 | Configuration | Area (µm²) | Estimated Fmax (MHz) | Estimated Power (mW) | Energy/Cycle (nJ)|
-|---|---|---|---|---|
+|---|---|---:|---:|---|
 | RCA (TAG + ALU) | 131,735.09 | 32.95 | 4.04 | 0.12261 |
 | KSA (TAG + ALU) | 134,935.66 | 49.02 | 5.99 | 0.12220 |
 | CLA (TAG + ALU) | 143,044.69 | 51.31 | 6.30 | 0.12278 |
