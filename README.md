@@ -4,7 +4,7 @@ The processor follows a **five-stage, in-order pipeline architecture** (IF, ID, 
 Classified as SISD under Flynn's taxonomy, it exploits instruction-level parallelism (ILP) by overlapping the execution of multiple instructions across pipeline stages.
 
 > **Core:** 51.31 MHz | 143,044.69 µm² | 6.30 mW <br>
-> **Energy per Cycle (EPC):** 0.12278 pJ/cycle <br>
+> **Energy per Cycle (EPC):** 0.12278 nJ/cycle <br>
 > **Technology Node:** Sky130HD
 
 <p align="center">
