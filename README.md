@@ -1,5 +1,5 @@
 # RV64I Pipelined Processor
-The processor follows a **five-stage, in-order pipeline architecture** (IF, ID, EX, MEM, WB), implementing a documented subset of the **RV64I Base Integer ISA**. It incorporates dedicated hazard handling, data forwarding paths, pipeline stalling, and control-flow redirection to manage instruction dependencies and execution flow.
+The processor follows a **five-stage, in-order pipeline architecture** (IF, ID, EX, MEM, WB), implementing a documented subset of the **RV64I Base Integer ISA**. It incorporates dedicated hazard handling, data forwarding paths, pipeline stalling, control-flow redirection and speculative execution with static predict-not-taken branch prediction to manage instruction dependencies and execution flow.
 
 Classified as SISD under Flynn's taxonomy, it exploits instruction-level parallelism (ILP) by overlapping the execution of multiple instructions across pipeline stages.
 
