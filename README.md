@@ -21,6 +21,27 @@ Classified as SISD under Flynn's taxonomy, it exploits instruction-level paralle
 ![GTKWave](https://img.shields.io/badge/GTKWave-Waveforms-F57C00?style=flat-square)
 ![Yosys](https://img.shields.io/badge/Yosys-Synthesis-43A047?style=flat-square)
 
+## ⚙️ Supported Instructions
+
+> 49 of 52 RV64I Base ISA instructions implemented.
+
+| Category | Instructions |
+|---|---|
+| Upper Immediate | `LUI`, `AUIPC` |
+| Control Transfer | `JAL`, `JALR` |
+| Conditional Branch | `BEQ`, `BNE`, `BLT`, `BGE`, `BLTU`, `BGEU` |
+| Loads | `LB`, `LH`, `LW`, `LD`, `LBU`, `LHU`, `LWU` |
+| Stores | `SB`, `SH`, `SW`, `SD` |
+| Immediate Arithmetic & Logic | `ADDI`, `SLTI`, `SLTIU`, `XORI`, `ORI`, `ANDI` |
+| Immediate Shifts | `SLLI`, `SRLI`, `SRAI` |
+| Register Arithmetic & Logic | `ADD`, `SUB`, `SLL`, `SLT`, `SLTU`, `XOR`, `SRL`, `SRA`, `OR`, `AND` |
+| Word Immediate Operations | `ADDIW`, `SLLIW`, `SRLIW`, `SRAIW` |
+| Word Register Operations | `ADDW`, `SUBW`, `SLLW`, `SRLW`, `SRAW` |
+
+> **Not Implemented:** `ECALL`, `EBREAK`, `FENCE`.
+
+For detailed instruction encodings, opcode mappings, ALU operation encodings, and instruction-to-control signal mappings, refer to [`ISA.md`](ISA.md).
+
 ## 📚 Documentation
 - [Instruction Set Architecture](ISA.md)
 
@@ -274,23 +295,6 @@ The hierarchical CLA (2 × 32-bit blocks) configuration achieved approximately 5
 Despite operating at considerably higher frequencies, both experimental configurations exhibit nearly identical estimated energy per cycle to the baseline. Among the evaluated configurations, KSA achieved the lowest estimated EPC (0.12220 nJ/cycle).
 
 > Adder architectures reuses the IP from [High-Performance Adder Architectures](https://github.com/KARAN-D05/High-Performance-Adder-Architectures).
-
-## ⚙️ Supported Instructions
-
-> 49 of 52 RV64I Base ISA instructions implemented
-
-| Category | Instructions |
-|---|---|
-| Upper Immediate | `LUI`, `AUIPC` |
-| Control Transfer | `JAL`, `JALR` |
-| Conditional Branch | `BEQ`, `BNE`, `BLT`, `BGE`, `BLTU`, `BGEU` |
-| Loads | `LB`, `LH`, `LW`, `LD`, `LBU`, `LHU`, `LWU` |
-| Stores | `SB`, `SH`, `SW`, `SD` |
-| Immediate Arithmetic & Logic | `ADDI`, `SLTI`, `SLTIU`, `XORI`, `ORI`, `ANDI` |
-| Immediate Shifts | `SLLI`, `SRLI`, `SRAI` |
-| Register Arithmetic & Logic | `ADD`, `SUB`, `SLL`, `SLT`, `SLTU`, `XOR`, `SRL`, `SRA`, `OR`, `AND` |
-| Word Immediate Operations | `ADDIW`, `SLLIW`, `SRLIW`, `SRAIW` |
-| Word Register Operations | `ADDW`, `SUBW`, `SLLW`, `SRLW`, `SRAW` |
 
 ## ⚙️ Implemented Modules
 
