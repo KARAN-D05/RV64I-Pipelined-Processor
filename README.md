@@ -23,7 +23,7 @@ Classified as SISD under Flynn's taxonomy, it exploits instruction-level paralle
 
 ## ⚙️ Supported Instructions
 
-> 49 of 52 RV64I Base ISA instructions implemented **(94.23% ISA coverage)**.
+> 49 RV64I Base ISA instructions implemented **(94.23% ISA coverage)**.
 
 | Category | Instructions |
 |---|---|
