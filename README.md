@@ -23,7 +23,7 @@ Classified as SISD under Flynn's taxonomy, it exploits instruction-level paralle
 
 ## ⚙️ Supported Instructions
 
-> 49 of 52 RV64I Base ISA instructions implemented.
+> 49 of 52 RV64I Base ISA instructions implemented **(94.23% ISA coverage)**.
 
 | Category | Instructions |
 |---|---|
@@ -37,8 +37,6 @@ Classified as SISD under Flynn's taxonomy, it exploits instruction-level paralle
 | Register Arithmetic & Logic | `ADD`, `SUB`, `SLL`, `SLT`, `SLTU`, `XOR`, `SRL`, `SRA`, `OR`, `AND` |
 | Word Immediate Operations | `ADDIW`, `SLLIW`, `SRLIW`, `SRAIW` |
 | Word Register Operations | `ADDW`, `SUBW`, `SLLW`, `SRLW`, `SRAW` |
-
-> **Not Implemented:** `ECALL`, `EBREAK`, `FENCE`.
 
 For detailed instruction encodings, opcode mappings, ALU operation encodings, and instruction-to-control signal mappings, refer to [`ISA.md`](ISA.md).
 
