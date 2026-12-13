@@ -55,6 +55,16 @@ This document defines the supported instructions, instruction encodings, ALU ope
 | LUI         | Upper Immediate   | `rd ← U-immediate`                                           |
 | AUIPC       | PC-relative       | `rd ← PC + U-immediate`                                      |
 
+### Unimplemented Instructions
+
+The following RV64I instructions are not currently supported:
+
+- `ECALL` - Environment call
+- `EBREAK` - Environment breakpoint
+- `FENCE` - Memory ordering
+
+These instructions involve environment interaction, exception/debug handling, and memory-ordering semantics, respectively, which are outside the scope of the current processor implementation.
+
 ## Instruction Encoding
 The processor uses the standard 32-bit RISC-V instruction formats.
 
