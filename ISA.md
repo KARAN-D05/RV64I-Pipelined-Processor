@@ -3,6 +3,8 @@ This document defines the supported instructions, instruction encodings, ALU ope
 
 ## Supported Instructions
 
+> 49 of 52 RV64I Base ISA instructions implemented (94.23% ISA coverage).
+
 | Instruction | Addressing Mode   | Operation                                                    |
 | ----------- | ----------------- | ------------------------------------------------------------ |
 | ADD         | Register          | `rd ← rs1 + rs2`                                             |
